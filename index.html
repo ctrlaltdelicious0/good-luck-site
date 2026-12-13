@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0e0c">
+  <meta name="description" content="A little luck for your midterms. You've got this, love.">
+  <title>good luck, love.</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230b0e0c'/%3E%3Ctext x='50' y='72' text-anchor='middle' font-size='80' fill='%23b7d7a7'%3E%E2%99%A7%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://unpkg.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="assets/clover-data.js"></script>
+  <script defer src="clover.js"></script>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <a class="wordmark" href="#" aria-label="A little luck, back to the beginning">
+        <span class="ascii-mark" aria-hidden="true">[ * ]</span> a little luck.
+      </a>
+      <span class="dedication">FOR YOUR MIDTERMS <span aria-hidden="true">↗</span></span>
+    </header>
+
+    <main>
+      <div class="intro">
+        <p class="eyebrow"><span class="small-star" aria-hidden="true">✳</span> to stef</p>
+        <h1>good luck<br><span>and study well &lt;3</span></h1>
+      </div>
+
+      <figure class="artwork" aria-label="A rotating four-leaf clover made of good-luck wishes in 77 languages, adapted from JIN2’s artwork.">
+        <div class="artwork-viewport">
+        <div class="artwork-halo" aria-hidden="true"></div>
+        <img id="clover-poster" class="clover-poster" src="assets/clover-poster.png" alt="Four-leaf clover made from good-luck wishes in many languages" width="1080" height="960">
+        <canvas id="clover" width="840" height="840" aria-hidden="true"></canvas>
+        <canvas id="sparkles" width="840" height="840" aria-hidden="true"></canvas>
+        </div>
+        <span class="artwork-index" aria-hidden="true">01 — A LITTLE LUCK</span>
+        <span class="artwork-symbol" aria-hidden="true">+</span>
+        <figcaption class="sr-only">A little extra luck for your midterms. The clover forms from multilingual wishes and turns slowly.</figcaption>
+      </figure>
+
+      <section class="wishes" aria-label="A wish for you">
+        <p class="reassurance" id="wish" aria-live="polite" aria-atomic="true">you’ve put in the work. now trust yourself.</p>
+        <div class="actions">
+          <button class="luck-button" id="more-luck" type="button">
+            <span>a little extra luck</span><span class="button-star" aria-hidden="true">✳</span>
+          </button>
+          <button class="motion-button" id="motion" type="button" aria-label="Pause clover animation" aria-pressed="false" title="Pause animation">
+            <svg class="pause-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M7 5v10M13 5v10" stroke="currentColor" stroke-width="1.5"/></svg>
+            <svg class="play-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m7 4 9 6-9 6V4Z" stroke="currentColor" stroke-width="1.3"/></svg>
+          </button>
+        </div>
+        <p class="postscript">one page at a time. i’m rooting for you.</p>
+      </section>
+    </main>
+
+    <footer>
+      <span class="footer-love">WITH LOVE, ALWAYS <span aria-hidden="true">♡</span></span>
+      <a href="https://github.com/JIN2-ASCII/-JIN2-ASCII/tree/main/GOOD-LUCK" target="_blank" rel="noopener noreferrer">clover by JIN2 <span aria-hidden="true">↗</span></a>
+    </footer>
+  </div>
+  <noscript><style>#clover,#sparkles,.motion-button{display:none}.clover-poster{opacity:1!important}</style></noscript>
+</body>
+</html>

@@ -1,0 +1,96 @@
+/* Vercel's framework-independent CSS exports, pinned to a published version.
+   The browser artwork is embedded locally and needs no network connection. */
+@import url("https://unpkg.com/geist@1.10.0/css/serif.css");
+@import url("https://unpkg.com/geist@1.10.0/css/mono.css");
+
+:root {
+  color-scheme: dark;
+  --background: #0b0e0c;
+  --ink: #eeeee5;
+  --sage: #bfd4ae;
+  --muted: #899287;
+  --quiet: #667262;
+  --line: #283127;
+  --mono: "Geist Mono", "SFMono-Regular", Consolas, monospace;
+  --serif: "Geist Serif", "Bodoni MT", "Times New Roman", serif;
+}
+* { box-sizing: border-box; }
+html { min-width: 280px; background: var(--background); scroll-behavior: smooth; }
+body { margin: 0; color: var(--ink); font-family: var(--mono); -webkit-font-smoothing: antialiased; }
+body::before {
+  position: fixed; content: ""; inset: 0; pointer-events: none; z-index: -1;
+  background-image: radial-gradient(#78916b0c .55px, transparent .55px);
+  background-size: 5px 5px;
+}
+::selection { background: #bfd4ae; color: #0b0e0c; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; cursor: pointer; border-radius: 0; -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--sage); outline-offset: 6px; }
+.page { max-width: 1600px; min-height: 100svh; margin: 0 auto; padding: 0 54px; display: flex; flex-direction: column; }
+.masthead { min-height: 80px; display: flex; align-items: center; justify-content: space-between; gap: 20px; border-bottom: 1px solid var(--line); }
+.wordmark { display: inline-flex; align-items: center; gap: 13px; font-size: 12px; letter-spacing: -.3px; }
+.ascii-mark { color: var(--sage); font-size: 15px; letter-spacing: -2px; padding-right: 3px; }
+.dedication { color: var(--muted); font-size: 9px; letter-spacing: 1.4px; }
+.dedication span { margin-left: 22px; color: var(--sage); font-size: 14px; }
+main { width: 100%; flex: 1; text-align: center; padding: 38px 0 32px; }
+.eyebrow { display: flex; justify-content: center; align-items: center; gap: 10px; margin: 0 0 19px; color: var(--muted); font-size: 9px; line-height: 1.5; letter-spacing: 2.15px; }
+.small-star { color: var(--sage); font-size: 14px; }
+h1 { position: relative; z-index: 1; font-family: var(--serif); font-size: clamp(60px, 6.4vw, 82px); font-weight: 400; line-height: .98; letter-spacing: -3.2px; margin: 0; }
+h1 span { color: var(--sage); }
+.artwork { position: relative; width: min(100%, clamp(300px, 42svh, 440px)); aspect-ratio: 1; margin: 4px auto 0; isolation: isolate; }
+.artwork-viewport { position: absolute; inset: 0; overflow: hidden; }
+.artwork-halo { position: absolute; inset: 12% 5% 0; background: radial-gradient(ellipse, #548f5810, transparent 65%); pointer-events: none; }
+.artwork canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+#clover { filter: drop-shadow(0 0 2px #92dc9420) drop-shadow(0 0 12px #73d98e0d); }
+#sparkles { pointer-events: none; }
+.clover-poster { position: absolute; left: -14.286%; top: -7.143%; width: 128.572%; height: 114.286%; object-fit: contain; opacity: 1; transition: opacity .5s; }
+.artwork.live .clover-poster { opacity: 0; pointer-events: none; }
+.artwork-index { position: absolute; left: -24px; bottom: 54px; color: #6d7b66; font-size: 8px; letter-spacing: 1.1px; writing-mode: vertical-rl; transform: rotate(180deg); }
+.artwork-symbol { position: absolute; right: -12px; bottom: 55px; color: #586c51; font-size: 18px; font-weight: 400; }
+.wishes { position: relative; z-index: 1; margin-top: 0; }
+.reassurance { max-width: 460px; min-height: 22px; margin: 0 auto 18px; color: #b2b8aa; font-size: 11px; line-height: 1.9; letter-spacing: -.2px; }
+.reassurance.changing { animation: wish-in .55s ease both; }
+.actions { display: flex; justify-content: center; align-items: stretch; gap: 8px; }
+.luck-button { display: flex; justify-content: space-between; align-items: center; gap: 34px; padding: 0 20px; min-height: 47px; min-width: 227px; border: 1px solid var(--sage); color: #1b2718; background: var(--sage); font-size: 11px; transition: background .2s, transform .2s, border-color .2s; }
+.luck-button:hover { background: #d2e4c3; border-color: #d2e4c3; }
+.luck-button:active { transform: translateY(1px); }
+.button-star { font-size: 20px; line-height: 1; transition: transform .6s; }
+.luck-button:hover .button-star { transform: rotate(90deg); }
+.motion-button { display: grid; place-items: center; width: 47px; min-height: 47px; padding: 0; border: 1px solid #3c4937; background: transparent; color: #a9bc9a; transition: background .2s, border-color .2s; }
+.motion-button:hover { border-color: #8ba27c; background: #bfd4ae08; }
+.motion-button svg { width: 18px; height: 18px; }
+.motion-button .play-icon, .motion-button[aria-pressed="true"] .pause-icon { display: none; }
+.motion-button[aria-pressed="true"] .play-icon { display: block; }
+.motion-button:disabled { display: none; }
+.postscript { margin: 17px 0 0; color: var(--muted); font-size: 9px; letter-spacing: .2px; line-height: 1.8; }
+footer { min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 20px; border-top: 1px solid var(--line); color: var(--quiet); font-size: 8px; letter-spacing: .7px; }
+.footer-love { letter-spacing: 1.25px; }
+.footer-love span { margin-left: 10px; color: #9ead92; font-size: 14px; vertical-align: -1px; }
+footer a { padding: 10px 0; transition: color .2s; }
+footer a:hover { color: var(--sage); }
+footer a span { margin-left: 5px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+@keyframes wish-in { from { opacity: .1; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+@media (min-width: 1000px) and (min-height: 1000px) { main { padding-top: 54px; } .artwork { width: 460px; margin-top: 10px; } }
+@media (max-width: 600px) {
+  .page { padding: 0 22px; }
+  .masthead { min-height: 76px; gap: 12px; }
+  .wordmark { font-size: 10px; gap: 8px; }
+  .ascii-mark { font-size: 13px; }
+  .dedication { font-size: 7px; letter-spacing: 1px; }
+  .dedication span { margin-left: 6px; font-size: 12px; }
+  main { padding: 46px 0 38px; }
+  .eyebrow { font-size: 8px; letter-spacing: 1.6px; margin-bottom: 20px; }
+  h1 { font-size: clamp(55px, 12.8vw, 76px); letter-spacing: -2.5px; line-height: 1.02; }
+  .artwork { width: 100%; max-width: 390px; margin-top: 12px; }
+  .artwork-index { left: -6px; bottom: 35px; font-size: 6px; }
+  .artwork-symbol { right: -2px; bottom: 35px; font-size: 15px; }
+  .reassurance { font-size: 9px; min-height: 36px; max-width: 290px; padding: 0 4px; margin-bottom: 17px; }
+  .luck-button { min-width: 210px; min-height: 46px; font-size: 10px; padding: 0 18px; }
+  .motion-button { width: 46px; min-height: 46px; }
+  .postscript { font-size: 8px; margin-top: 17px; }
+  footer { min-height: 72px; font-size: 6.5px; letter-spacing: .2px; gap: 10px; }
+  .footer-love { letter-spacing: .7px; }
+  .footer-love span { margin-left: 4px; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
